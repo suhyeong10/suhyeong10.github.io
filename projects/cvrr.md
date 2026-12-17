@@ -14,9 +14,9 @@ authors:
   - Jaewoo Kang
 corresponding_authors:
   - Jaewoo Kang
-venue: Preprint
-year: 2026
-publication_date: '2026-09-06'
+venue: ICLR · Accepted
+year: 2027
+publication_date: '2027'
 paper: https://arxiv.org/pdf/2609.06746
 model: https://huggingface.co/collections/dmis-lab/cvrr
 code: https://github.com/dmis-lab/CVRR
@@ -31,6 +31,8 @@ figure_credit: "Figure 2 from Park, Jung, and Kang (2026), resized and re-encode
 ---
 
 ## Abstract {#abstract}
+
+Accepted at ICLR 2027.
 
 Causal Visual Recurrent Reasoning (CVRR) tests whether a vision-language model can retain visual reasoning ability when it has to answer through a recurrent hidden state. The model starts with a question representation formed by the pretrained backbone, updates that representation against the image several times, and decodes through the final state. Across four benchmarks, CVRR outperformed retrained latent reasoning baselines subject to the same decoder constraint. [Paper](https://arxiv.org/pdf/2609.06746)
 

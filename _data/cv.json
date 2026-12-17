@@ -1,5 +1,5 @@
 {
-  "revision": "cv-publication-citations-2026-11-15",
+  "revision": "cv-cvrr-iclr-2027-2026-12-17",
   "contact": {
     "location": "Seoul, Republic of Korea",
     "email": "pshpulip22@korea.ac.kr"
@@ -180,11 +180,12 @@
         "Junha Jung",
         "Jaewoo Kang"
       ],
-      "venue": "Preprint",
-      "year": 2026,
+      "venue": "ICLR",
+      "proceedings": "International Conference on Learning Representations (ICLR)",
+      "citation_details": "Accepted for publication",
+      "year": 2027,
       "paper": "https://arxiv.org/abs/2609.06746",
       "id": "cvrr",
-      "publication_date": "2026-09-06",
       "corresponding_authors": [
         "Jaewoo Kang"
       ]
